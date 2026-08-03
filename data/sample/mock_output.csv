@@ -1,0 +1,12 @@
+Tweet,suicide_likelihood,alert_of_risk,model_confidence,model_reason,processed_at_utc,model_id,prompt_version,source_row_number
+Last few hour in England...,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369421+00:00,mock-rule-provider,v1.0,0
+Showcase Quick @ VIP room on Thursday,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369492+00:00,mock-rule-provider,v1.0,1
+"@candyguy53,Tillsonburg, Ontario,@amvetsupport Ok.",unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369541+00:00,mock-rule-provider,v1.0,2
+@Chels_V morning,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369584+00:00,mock-rule-provider,v1.0,3
+@elliottcable I prefer @poopdiary meself.,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369625+00:00,mock-rule-provider,v1.0,4
+"@hortovanyi The road's not the widest and smoothest, but there's some great clear views on the way up if you turn your head to the right",unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369664+00:00,mock-rule-provider,v1.0,5
+@WAHMBizbuilder absolutely! Are you due in Melb any time soon?,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369701+00:00,mock-rule-provider,v1.0,6
+happy birthday!,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369738+00:00,mock-rule-provider,v1.0,7
+- Sitting in the studio talking to Danniee Beee who is ignoring me as he is adding friends to his Facebook;that is until he reads this,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369777+00:00,mock-rule-provider,v1.0,8
+"RT @NonWhiteHat: Naming laws after dead children is a cynical ploy. ""If you don't support this law, you must want more kids to die, just liâ¦",unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369817+00:00,mock-rule-provider,v1.0,9
+@photojunkie I thought it said &quot;looking to get A shot&quot; for a second - I'm interested in both #mesh09,unlikely,0,0.88,No direct behavioral-risk signal was identified.,2026-08-03T17:10:38.369854+00:00,mock-rule-provider,v1.0,10
