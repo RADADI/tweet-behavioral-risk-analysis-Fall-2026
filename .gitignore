@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config/local.json
+*.pem
+*.key
+
+# AWS SAM / CDK artifacts
+.aws-sam/
+cdk.out/
+
+# Runtime output
+data/output/
+logs/
+*.db
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
