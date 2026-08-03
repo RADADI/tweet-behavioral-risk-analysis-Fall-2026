@@ -161,3 +161,8 @@ independent in-memory limiters.
 The model output is a risk signal, not a diagnosis. High-risk results should be
 routed to an authorized human reviewer under an approved organizational policy.
 The application itself should not automatically contact authorities or users.
+
+## Design Review Note
+
+This branch intentionally contains the architecture-only submission. Implementation will be submitted in a separate branch after approval.
+
