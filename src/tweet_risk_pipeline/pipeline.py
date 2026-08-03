@@ -30,13 +30,22 @@ def prepare_input(
     random_seed: int = 42,
 ) -> tuple[pd.DataFrame, str]:
     """Read, validate, and optionally sample a CSV without replacement."""
+
     frame = pd.read_csv(input_path)
     text_column = resolve_text_column(frame.columns)
 
     if frame.empty:
         raise ValueError("Input CSV contains no rows")
 
-    frame[text_column] = frame[text_column].fillna("").astype(str).str.strip()
+    cleaned_tweet_text = (
+        frame[text_column]
+        .fillna("")
+        .astype("string")
+        .str.strip()
+    )
+
+    frame = frame.assign(**{text_column: cleaned_tweet_text})
+
     if (frame[text_column] == "").any():
         empty_count = int((frame[text_column] == "").sum())
         raise ValueError(f"Input contains {empty_count} empty tweet rows")
@@ -44,8 +53,10 @@ def prepare_input(
     if sample_size is not None:
         if sample_size < 1:
             raise ValueError("sample_size must be at least 1")
+
         if sample_size > len(frame):
             raise ValueError("sample_size cannot exceed the number of rows")
+
         frame = frame.sample(
             n=sample_size,
             replace=False,
@@ -53,7 +64,6 @@ def prepare_input(
         ).reset_index(drop=True)
 
     return frame, text_column
-
 
 def process_frame(
     frame: pd.DataFrame,
